@@ -1,0 +1,11 @@
+These are the overviews that are to be done each sprint date will have this broken down.
+- Rooms 3,000
+- Classes 15
+- Races 25
+- Levels 500
+- Quests 200
+- Monsters 4,000
+- NPC 20
+- Items 10,000
+- Player 10
+-
