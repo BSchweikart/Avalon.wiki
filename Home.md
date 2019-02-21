@@ -1,5 +1,6 @@
 Welcome to the Avalon wiki!
 
-Please use look through this before contacting the DEV team.
+This project was finished for the class
+I will be building one on the side to upload at a later date.
 
 
